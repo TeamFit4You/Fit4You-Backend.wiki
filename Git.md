@@ -42,7 +42,10 @@ Github Flow 전략을 활용합니다. 다음 과정을 따릅니다.
 #### 1.1.3 Branch Naming Rule
 branch는 작업 단위 혹은 기능 단위로 생성합니다.
 branch 생성은 issue를 먼저 작성하는 것으로부터 시작합니다.
-issue를 작성하게 되면 생성되는 번호가 존재합니다. 이 번호와 issue에 대한 간단한 설명으로 branch 이름을 설정합니다.
+
+issue를 작성하게 되면 생성되는 번호가 존재합니다.
+이 번호와 issue에 대한 간단한 설명으로 branch 이름을 설정합니다.
+
 양식은 다음과 같습니다.
 `<prefix>/<issue number>-<description>`
 
@@ -60,13 +63,16 @@ hotfix/11-main-activty-bug
 #### 1.1.4. Issues
 작업 시작 전 issue 생성이 선행되어야 합니다.
 issue는 작업 단위, 기능 단위로 생성합니다.
+
 생성 후 issue number를 참고하여 branch name과 commit message를 작성합니다.
 
 issue 제목은 기능의 대표적인 설명이 들어갑니다.
 내용은 세부적인 내용과 작업 진행 상황을 작성합니다.
 
 issue를 생성할 때 Github 오른편의 Assignees Label, Development를 적용합니다.
+
 Label에는 `담당자`, `TODO`, `우선순위` 등의 Label을 추가합니다.
+
 예를 들어 대기 중인 issue는 `TODO`, 진행 중이라면 `In Progress`, 완료되었다면 `Complete` Label을 추가합니다.
 
 ##### Issue Naming Rule
